@@ -1,0 +1,25 @@
+item,repo,x_formalization,y_novelty,label,status
+Erdos 514 dominating,Svyable/erdos-514-palomar,95,55,PURE,registered PALOMAR-2026-12-08-000076
+Erdos 514(ii),Svyable/erdos-514-palomar,95,50,PURE,registered PALOMAR-2026-12-11-000027
+Erdos 1218 non-strong-limit,Svyable/erdos-1218-palomar,95,45,PURE,registered PALOMAR-2026-12-05-000069
+Erdos 1168 conditional,Svyable/erdos-1168,85,60,conditional,submitted review running
+Erdos 1218 GCH,Svyable/erdos-1218-gch-palomar,85,55,conditional,blocked one active submission
+Rotkiewicz,Svyable/rotkiewicz-palomar,90,35,classical,click-ready
+Erdos 1115,Svyable/erdos-1115,90,40,classical,click-ready adaptation
+Erdos 517 Fejer,Svyable/erdos-517,90,45,classical,click-ready variant
+Erdos 1148 weaker,Svyable/erdos-1148,88,50,PURE,click-ready weaker variant
+Erdos 629 n2=6,Svyable/erdos-629,88,45,PURE,click-ready
+Erdos 902 f2=7,Svyable/erdos-902,88,40,classical,click-ready
+Erdos 652 first,Svyable/erdos-652,88,40,classical,click-ready
+Erdos 669,Svyable/erdos-669,88,40,classical,click-ready
+Erdos 661 Lenz,Svyable/erdos-661,88,40,classical,click-ready
+Erdos 650 f3<=9,Svyable/erdos-650,80,75,PURE,novel mechanism candidate
+Erdos 460 cumulative deficit,Svyable/erdos-460,55,90,conditional,flip lemma open
+Sidon Joint2 pair-location,Svyable/erdos-30,60,90,conditional,epsilon open
+Collatz paid-cut,Svyable/collatz,65,85,PURE,uniform license open
+Leapfrog2 Singer margin,Svyable/erdos-30,85,55,classical,h(N)>sqrt(N)+1/3 i.o.
+Green B3 pieces,Svyable/erdos-30,55,65,PURE,Theorem 12 wall
+ProofAtlas 500 board,Svyable/500,70,70,CLAIM,OpenAI kills unverified
+FC 514 statement,google-deepmind/formal-conjectures,60,40,classical,PR 8514 review
+MathEconLib Bellman,matheconlib,80,55,PURE,merged upstream
+Alexeev ports 55/27/182,Svyable/erdos-55,90,20,port,click-ready credited

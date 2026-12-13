@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640">
+<style>text{fill:#e8ecff;font-family:Arial,sans-serif;font-size:16px}.s{font-size:13px;fill:#aeb9e8}.b{font-size:15px}.h{font-size:13px;fill:#ffd166;font-weight:bold;letter-spacing:2px}.gold{fill:#ffd166}.mono{font-family:monospace;font-size:14px;fill:#52e6a8}.title{font-size:27px;font-weight:bold}</style>
+<rect width="980" height="640" fill="#0b1020"/>
+<text x="36" y="48" class="title">Erdos 460 — anchor eats the shell</text>
+<rect x="36" y="62" width="147" height="26" rx="13" fill="#ffd166"/>
+<text x="49" y="80" style="fill:#0b1020;font-weight:bold;font-size:14px">conditional</text>
+<text x="180" y="80" class="s">Svyable/erdos-460 @ 4157e36ad001 · AnalyticAudit.lean, Audit.lean</text>
+<rect x="36" y="104" width="370" height="360" rx="16" fill="#101831" stroke="#2b3766"/>
+<g transform="translate(36,118)"><rect x="40" y="130" width="250" height="64" fill="#ff6b6b"/><rect x="290" y="130" width="70" height="64" fill="#24305c" stroke="#6cb6ff" stroke-width="3"/>
+<text x="60" y="168">anchor claims</text><text x="292" y="168" class="s">shell</text><text x="40" y="250" class="s">powers of two leak only</text></g>
+<text x="430" y="118" class="h">PROVED</text>
+<text x="430" y="140" class="b">Variance bound (Li 4.3) written; density-one normal</text>
+<text x="430" y="159" class="b">order Lean core; dyadic gain s_k ~ 0.8/(k+1).</text>
+<text x="430" y="194" class="h">MECHANISM SHAPE</text>
+<text x="430" y="216" class="b">Greedy reciprocal scan: anchor claims almost</text>
+<text x="430" y="235" class="b">everything before a shell; only powers of two leak.</text>
+<text x="430" y="254" class="b">Cumulative deficit, not per-shell.</text>
+<text x="430" y="289" class="h">WHERE IT STOPS</text>
+<text x="430" y="311" class="b">Pointwise divergence open. Restricted shell lemma</text>
+<text x="430" y="330" class="b">dead by odd-primorial counterexample.</text>
+<rect x="36" y="482" width="908" height="132" rx="14" fill="#0e1a14" stroke="#245c40"/>
+<text x="54" y="508" class="h">LEAN INTERFACE — MISSING CONNECTION AS A TYPE</text>
+<text x="54" y="532" class="mono">theorem deficit_bounded : exists E, forall n, sum_A max (c*u A - s A - C*(u A/n)*log</text>
+<text x="54" y="551" class="mono">n) 0 &lt;= E</text>
+<text x="54" y="578" class="s">Falsifier: Same-endpoint family making E(c,C) unbounded for every fixed c&gt;0, C&gt;=0.</text>
+<text x="54" y="597" class="s">Next flip: 45-min cumulative-deficit falsification sprint; owner-mass must charge</text>
+<text x="54" y="616" class="s">blocker reuse.</text>
+</svg>

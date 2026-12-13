@@ -6,3 +6,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/check_scoreboard.py && python3 -O scripts/check_scoreboard.py
+      - run: python3 scripts/check_diagrams.py && python3 -O scripts/check_diagrams.py

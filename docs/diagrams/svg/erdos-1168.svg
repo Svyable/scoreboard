@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640">
+<style>text{fill:#e8ecff;font-family:Arial,sans-serif;font-size:16px}.s{font-size:13px;fill:#aeb9e8}.b{font-size:15px}.h{font-size:13px;fill:#ffd166;font-weight:bold;letter-spacing:2px}.gold{fill:#ffd166}.mono{font-family:monospace;font-size:14px;fill:#52e6a8}.title{font-size:27px;font-weight:bold}</style>
+<rect width="980" height="640" fill="#0b1020"/>
+<text x="36" y="48" class="title">Erdos 1168 — conditional colouring + transversal</text>
+<rect x="36" y="62" width="147" height="26" rx="13" fill="#ffd166"/>
+<text x="49" y="80" style="fill:#0b1020;font-weight:bold;font-size:14px">conditional</text>
+<text x="180" y="80" class="s">Svyable/erdos-1168 @ f7ce046c9aaf · ActivationBoxChallenge.lean, ActivationStabilityChallenge.lean</text>
+<rect x="36" y="104" width="370" height="360" rx="16" fill="#101831" stroke="#2b3766"/>
+<g transform="translate(36,118)"><rect x="50" y="70" width="250" height="34" fill="#52e6a8" opacity="0.85"/>
+<rect x="78" y="112" width="250" height="34" fill="#6cb6ff" opacity="0.85"/>
+<rect x="106" y="154" width="250" height="34" fill="#ffd166" opacity="0.85"/>
+<rect x="134" y="196" width="250" height="34" fill="#ff6b6b" opacity="0.85"/>
+<text x="50" y="300" class="s">conditional layers -> unconditional wall</text></g>
+<text x="430" y="118" class="h">PROVED</text>
+<text x="430" y="140" class="b">Five conditional variants + 15 local ZFC</text>
+<text x="430" y="159" class="b">transversal/packing/factorization results;</text>
+<text x="430" y="178" class="b">mechanical verification passed.</text>
+<text x="430" y="213" class="h">MECHANISM SHAPE</text>
+<text x="430" y="235" class="b">Cofinality colouring e on theta=aleph_{w+1};</text>
+<text x="430" y="254" class="b">block/shift lift e-&gt;c is the bridge shape.</text>
+<text x="430" y="289" class="h">WHERE IT STOPS</text>
+<text x="430" y="311" class="b">Unconditional pair colouring c on kappa with chi</text>
+<text x="430" y="330" class="b">exactly kappa open; registration unconfirmed, README</text>
+<text x="430" y="349" class="b">fix owed.</text>
+<rect x="36" y="482" width="908" height="132" rx="14" fill="#0e1a14" stroke="#245c40"/>
+<text x="54" y="508" class="h">LEAN INTERFACE — MISSING CONNECTION AS A TYPE</text>
+<text x="54" y="532" class="mono">theorem lift_e_to_c : Colouring theta -&gt; exists c : PairColouring kappa, chromatic c =</text>
+<text x="54" y="551" class="mono">kappa</text>
+<text x="54" y="578" class="s">Falsifier: Conditional variant whose hypotheses cannot be discharged in ZFC alone.</text>
+<text x="54" y="597" class="s">Next flip: Register verified commit, merge README fix after; do not submit transversal</text>
+<text x="54" y="616" class="s">alone.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640">
+<style>text{fill:#e8ecff;font-family:Arial,sans-serif;font-size:16px}.s{font-size:13px;fill:#aeb9e8}.b{font-size:15px}.h{font-size:13px;fill:#6cb6ff;font-weight:bold;letter-spacing:2px}.gold{fill:#ffd166}.mono{font-family:monospace;font-size:14px;fill:#52e6a8}.title{font-size:27px;font-weight:bold}</style>
+<rect width="980" height="640" fill="#0b1020"/>
+<text x="36" y="48" class="title">Erdos 1115 — slow growth variant</text>
+<rect x="36" y="62" width="125" height="26" rx="13" fill="#6cb6ff"/>
+<text x="49" y="80" style="fill:#0b1020;font-weight:bold;font-size:14px">classical</text>
+<text x="180" y="80" class="s">Svyable/erdos-1115 @ 4b57309a64a3 · Audit.lean, Challenge.lean</text>
+<rect x="36" y="104" width="370" height="360" rx="16" fill="#101831" stroke="#2b3766"/>
+<g transform="translate(36,118)"><path d="M40 280 C140 90 240 90 350 150" fill="none" stroke="#52e6a8" stroke-width="5"/>
+<path d="M40 300 C160 180 260 190 350 210" fill="none" stroke="#ff6b6b" stroke-width="4" stroke-dasharray="8 6"/>
+<text x="200" y="110" class="s">proved bound</text><text x="210" y="245" class="s">wall / loss</text></g>
+<text x="430" y="118" class="h">PROVED</text>
+<text x="430" y="140" class="b">Main + slow-growth variant click-ready at 4b57309,</text>
+<text x="430" y="159" class="b">CI green, no duplicate.</text>
+<text x="430" y="194" class="h">MECHANISM SHAPE</text>
+<text x="430" y="216" class="b">Goldberg-Eremenko import + order-zero bridge: growth</text>
+<text x="430" y="235" class="b">curve pinned between bounds.</text>
+<text x="430" y="270" class="h">WHERE IT STOPS</text>
+<text x="430" y="292" class="b">Liminf strengthening killed by Toppila 1984; submit</text>
+<text x="430" y="311" class="b">unconfirmed, never record as registered.</text>
+<rect x="36" y="482" width="908" height="132" rx="14" fill="#0e1a14" stroke="#245c40"/>
+<text x="54" y="508" class="h">LEAN INTERFACE — MISSING CONNECTION AS A TYPE</text>
+<text x="54" y="532" class="mono">theorem erdos_1115_exact : Statement1115  -- exact FC scope only, no liminf</text>
+<text x="54" y="551" class="mono">strengthening</text>
+<text x="54" y="578" class="s">Falsifier: Toppila-type example violating any stronger liminf claim.</text>
+<text x="54" y="597" class="s">Next flip: Refill Palomar form in one session at exact head when slot clears.</text>
+</svg>

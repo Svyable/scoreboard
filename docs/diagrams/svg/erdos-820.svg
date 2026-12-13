@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640">
+<style>text{fill:#e8ecff;font-family:Arial,sans-serif;font-size:16px}.s{font-size:13px;fill:#aeb9e8}.b{font-size:15px}.h{font-size:13px;fill:#ffd166;font-weight:bold;letter-spacing:2px}.gold{fill:#ffd166}.mono{font-family:monospace;font-size:14px;fill:#52e6a8}.title{font-size:27px;font-weight:bold}</style>
+<rect width="980" height="640" fill="#0b1020"/>
+<text x="36" y="48" class="title">Erdos 820 — absorption vs analytic core</text>
+<rect x="36" y="62" width="147" height="26" rx="13" fill="#ffd166"/>
+<text x="49" y="80" style="fill:#0b1020;font-weight:bold;font-size:14px">conditional</text>
+<text x="180" y="80" class="s">Svyable/erdos-820 @ 0a113f9db8c5 · Challenge.lean, Erdos820.lean</text>
+<rect x="36" y="104" width="370" height="360" rx="16" fill="#101831" stroke="#2b3766"/>
+<g transform="translate(36,118)"><path d="M40 280 C140 90 240 90 350 150" fill="none" stroke="#52e6a8" stroke-width="5"/>
+<path d="M40 300 C160 180 260 190 350 210" fill="none" stroke="#ff6b6b" stroke-width="4" stroke-dasharray="8 6"/>
+<text x="200" y="110" class="s">proved bound</text><text x="210" y="245" class="s">wall / loss</text></g>
+<text x="430" y="118" class="h">PROVED</text>
+<text x="430" y="140" class="b">Absorption c_H &gt;= log phi proved; free variants</text>
+<text x="430" y="159" class="b">formalized.</text>
+<text x="430" y="194" class="h">MECHANISM SHAPE</text>
+<text x="430" y="216" class="b">Combinatorial absorption curve meets explicit-</text>
+<text x="430" y="235" class="b">formula analytic core at the constant.</text>
+<text x="430" y="270" class="h">WHERE IT STOPS</text>
+<text x="430" y="292" class="b">Analytic core (explicit formula) open; Goldbach</text>
+<text x="430" y="311" class="b">short intervals blocked on same core.</text>
+<rect x="36" y="482" width="908" height="132" rx="14" fill="#0e1a14" stroke="#245c40"/>
+<text x="54" y="508" class="h">LEAN INTERFACE — MISSING CONNECTION AS A TYPE</text>
+<text x="54" y="532" class="mono">theorem explicit_formula_core : forall x&gt;=X0, |psi x - x| &lt;= C * sqrt x * log^2 x  --</text>
+<text x="54" y="551" class="mono">GRH shape</text>
+<text x="54" y="578" class="s">Falsifier: Absorption constant below log phi, or analytic error swamping main term.</text>
+<text x="54" y="597" class="s">Next flip: Explicit-formula core shared with 462/820/Goldbach lanes.</text>
+</svg>

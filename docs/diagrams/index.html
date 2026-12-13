@@ -1,0 +1,116 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Proof diagrams — picture to Lean interface</title>
+<style>body{font-family:system-ui;background:#0b1020;color:#e8ecff;margin:36px}h1{font-size:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(560px,1fr));gap:22px}
+.card{background:#141b33;border:1px solid #2b3766;border-radius:18px;padding:18px}img{width:100%;height:auto;border-radius:12px}
+a{color:#6cb6ff}.chip{background:#24305c;border-radius:999px;padding:2px 10px;font-size:13px}
+pre{background:#0e1a14;padding:16px;border-radius:12px;overflow:auto;color:#52e6a8}</style></head><body>
+<h1>Thinking in pictures, stacking in Lean</h1>
+<p>Each diagram: what is proved, the mechanism shape, where it stops, the exact Lean
+interface for the missing connection, and a falsifier. Labels are exact:
+PURE / CLAIM / conditional / classical / port. A picture suggests what must connect;
+the Lean type names the missing object before tactics.</p>
+<h2>Pyramid of contracts</h2>
+<pre>apex theorem (exact statement, frozen)
+  ^ composition build: removes one assumption, or it is not progress
+  |
+contract per agent: imports + hypotheses + theorem type + falsifier
+  output: buildable .lean file  OR  exact unclosed obligation
+  checker: positive / falsifier / boundary controls, python3 and python3 -O
+  certification: exit 0, -DwarningAsError, zero sorry, standard axioms only
+clone inherits the proof plan, never the proof status</pre>
+<div class="grid"><section class="card"><h2>Erdos 514 — barrier that joins <span class="chip">PURE</span></h2>
+<a href="svg/erdos-514.svg"><img src="svg/erdos-514.svg" alt="Erdos 514 — barrier that joins"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-514-palomar">Svyable/erdos-514-palomar</a> @ 518465591513 ·
+<a href="png/erdos-514.png">PNG</a></p><p><b>Next flip:</b> Byte-match registered variant vs FC length_bound; v2 if coverage gap.</p></section>
+<section class="card"><h2>Erdos 517 — nested windows, shared repairs <span class="chip">classical</span></h2>
+<a href="svg/erdos-517.svg"><img src="svg/erdos-517.svg" alt="Erdos 517 — nested windows, shared repairs"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-517">Svyable/erdos-517</a> @ 5cf834053745 ·
+<a href="png/erdos-517.png">PNG</a></p><p><b>Next flip:</b> Global sparsity of one fixed entire function, not window sparsity.</p></section>
+<section class="card"><h2>Erdos 460 — anchor eats the shell <span class="chip">conditional</span></h2>
+<a href="svg/erdos-460.svg"><img src="svg/erdos-460.svg" alt="Erdos 460 — anchor eats the shell"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-460">Svyable/erdos-460</a> @ 4157e36ad001 ·
+<a href="png/erdos-460.png">PNG</a></p><p><b>Next flip:</b> 45-min cumulative-deficit falsification sprint; owner-mass must charge blocker reuse.</p></section>
+<section class="card"><h2>Erdos 30 Sidon — pair locations, not counts <span class="chip">conditional</span></h2>
+<a href="svg/erdos-30.svg"><img src="svg/erdos-30.svg" alt="Erdos 30 Sidon — pair locations, not counts"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-30">Svyable/erdos-30</a> @ 0a4075a5d7a2 ·
+<a href="png/erdos-30.png">PNG</a></p><p><b>Next flip:</b> Reject lag-matched non-Sidon control, then Joint 2 epsilon.</p></section>
+<section class="card"><h2>Empty arc — cut the Singer circle <span class="chip">PURE</span></h2>
+<a href="svg/empty-arc.svg"><img src="svg/empty-arc.svg" alt="Empty arc — cut the Singer circle"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/empty-arc">Svyable/empty-arc</a> @ adcc83c15afc ·
+<a href="png/empty-arc.png">PNG</a></p><p><b>Next flip:</b> k-consecutive gap-sum distinctness to force lambda&gt;3/2 elementarily.</p></section>
+<section class="card"><h2>Erdos 650 — Hall neighbourhood of marks <span class="chip">PURE</span></h2>
+<a href="svg/erdos-650.svg"><img src="svg/erdos-650.svg" alt="Erdos 650 — Hall neighbourhood of marks"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-650">Svyable/erdos-650</a> @ 5dfe738e9acb ·
+<a href="png/erdos-650.png">PNG</a></p><p><b>Next flip:</b> Exclude one residual profile arithmetically or kernel-decide (4,4,4).</p></section>
+<section class="card"><h2>Erdos 782 — square rectangles kill cubes <span class="chip">conditional</span></h2>
+<a href="svg/erdos-782.svg"><img src="svg/erdos-782.svg" alt="Erdos 782 — square rectangles kill cubes"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-782">Svyable/erdos-782</a> @ c14d657e24dc ·
+<a href="png/erdos-782.png">PNG</a></p><p><b>Next flip:</b> Extract explicit K from uniform-forms argument.</p></section>
+<section class="card"><h2>Erdos 156 — maximal Sidon phase rigidity <span class="chip">PURE</span></h2>
+<a href="svg/erdos-156.svg"><img src="svg/erdos-156.svg" alt="Erdos 156 — maximal Sidon phase rigidity"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-156">Svyable/erdos-156</a> @ 73cd12307874 ·
+<a href="png/erdos-156.png">PNG</a></p><p><b>Next flip:</b> Port Lean lane, replay, test tangent certificate sharpness.</p></section>
+<section class="card"><h2>Erdos 273 — covering system period 360 <span class="chip">classical</span></h2>
+<a href="svg/erdos-273.svg"><img src="svg/erdos-273.svg" alt="Erdos 273 — covering system period 360"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/500">Svyable/500</a> @ c84ebb04b923 ·
+<a href="png/erdos-273.png">PNG</a></p><p><b>Next flip:</b> p&gt;=5 search/bounds; dao42 was idea-only, no license, no code copied.</p></section>
+<section class="card"><h2>Erdos 1168 — conditional colouring + transversal <span class="chip">conditional</span></h2>
+<a href="svg/erdos-1168.svg"><img src="svg/erdos-1168.svg" alt="Erdos 1168 — conditional colouring + transversal"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-1168">Svyable/erdos-1168</a> @ f7ce046c9aaf ·
+<a href="png/erdos-1168.png">PNG</a></p><p><b>Next flip:</b> Register verified commit, merge README fix after; do not submit transversal alone.</p></section>
+<section class="card"><h2>Erdos 1218 — strong limit wall <span class="chip">PURE</span></h2>
+<a href="svg/erdos-1218.svg"><img src="svg/erdos-1218.svg" alt="Erdos 1218 — strong limit wall"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-1218-palomar">Svyable/erdos-1218-palomar</a> @ b703f04166e7 ·
+<a href="png/erdos-1218.png">PNG</a></p><p><b>Next flip:</b> Land prefix_card_le, discharge hzeros, then GCH package.</p></section>
+<section class="card"><h2>Erdos 1115 — slow growth variant <span class="chip">classical</span></h2>
+<a href="svg/erdos-1115.svg"><img src="svg/erdos-1115.svg" alt="Erdos 1115 — slow growth variant"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-1115">Svyable/erdos-1115</a> @ 4b57309a64a3 ·
+<a href="png/erdos-1115.png">PNG</a></p><p><b>Next flip:</b> Refill Palomar form in one session at exact head when slot clears.</p></section>
+<section class="card"><h2>Erdos 241 Green B3 — energy funnel <span class="chip">PURE</span></h2>
+<a href="svg/green-b3.svg"><img src="svg/green-b3.svg" alt="Erdos 241 Green B3 — energy funnel"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/green-b3">Svyable/green-b3</a> @ e7e22f899d21 ·
+<a href="png/green-b3.png">PNG</a></p><p><b>Next flip:</b> Port both pieces to one pin, replay, then Theorem 12.</p></section>
+<section class="card"><h2>Trifference #399 — moment integrality gap <span class="chip">conditional</span></h2>
+<a href="svg/moment-obstruction.svg"><img src="svg/moment-obstruction.svg" alt="Trifference #399 — moment integrality gap"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/moment-obstruction">Svyable/moment-obstruction</a> @ 51ba029672f1 ·
+<a href="png/moment-obstruction.png">PNG</a></p><p><b>Next flip:</b> Reproduce Kurz seed enumeration with replayable augmentation log.</p></section>
+<section class="card"><h2>Rota #476 — MUB sextuple residual <span class="chip">conditional</span></h2>
+<a href="svg/mub-sextuple.svg"><img src="svg/mub-sextuple.svg" alt="Rota #476 — MUB sextuple residual"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/mub-sextuple">Svyable/mub-sextuple</a> @ 765287dbfab5 ·
+<a href="png/mub-sextuple.png">PNG</a></p><p><b>Next flip:</b> Three-mark discriminant: 9-4=5=0 is the char-5 degeneracy.</p></section>
+<section class="card"><h2>Zaremba #482 — folding tower wall <span class="chip">PURE</span></h2>
+<a href="svg/zaremba-fold.svg"><img src="svg/zaremba-fold.svg" alt="Zaremba #482 — folding tower wall"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/zaremba-fold">Svyable/zaremba-fold</a> @ 907cc4821c05 ·
+<a href="png/zaremba-fold.png">PNG</a></p><p><b>Next flip:</b> Seed search c=25,27 or sigma-asymmetric invariant.</p></section>
+<section class="card"><h2>Paired Hall — measure feeds matching <span class="chip">PURE</span></h2>
+<a href="svg/paired-hall.svg"><img src="svg/paired-hall.svg" alt="Paired Hall — measure feeds matching"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/paired-hall">Svyable/paired-hall</a> @ 239a22abec0f ·
+<a href="png/paired-hall.png">PNG</a></p><p><b>Next flip:</b> Construct cube pair table or pass vertex-load promotion test.</p></section>
+<section class="card"><h2>Collatz — paid cut, equality unpaid <span class="chip">PURE</span></h2>
+<a href="svg/collatz.svg"><img src="svg/collatz.svg" alt="Collatz — paid cut, equality unpaid"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/collatz">Svyable/collatz</a> @ e04567dcd100 ·
+<a href="png/collatz.png">PNG</a></p><p><b>Next flip:</b> Borrow &gt;=10 steps or change rank; exhibit c=1 mod 9 opposite components.</p></section>
+<section class="card"><h2>Erdos 820 — absorption vs analytic core <span class="chip">conditional</span></h2>
+<a href="svg/erdos-820.svg"><img src="svg/erdos-820.svg" alt="Erdos 820 — absorption vs analytic core"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-820">Svyable/erdos-820</a> @ 0a113f9db8c5 ·
+<a href="png/erdos-820.png">PNG</a></p><p><b>Next flip:</b> Explicit-formula core shared with 462/820/Goldbach lanes.</p></section>
+<section class="card"><h2>Erdos 881 — order-12 construction parked <span class="chip">conditional</span></h2>
+<a href="svg/erdos-881.svg"><img src="svg/erdos-881.svg" alt="Erdos 881 — order-12 construction parked"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-881-k12">Svyable/erdos-881-k12</a> @ c210bdec820a ·
+<a href="png/erdos-881.png">PNG</a></p><p><b>Next flip:</b> Referee Yan claim before more cooking.</p></section>
+<section class="card"><h2>Erdos 936 — abc bridge quartet <span class="chip">conditional</span></h2>
+<a href="svg/erdos-936.svg"><img src="svg/erdos-936.svg" alt="Erdos 936 — abc bridge quartet"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-936">Svyable/erdos-936</a> @ ac979476164d ·
+<a href="png/erdos-936.png">PNG</a></p><p><b>Next flip:</b> Replay abc at exact commit when Sven gives flagged-clone go-ahead.</p></section>
+<section class="card"><h2>Erdos 985 — external proof, CLA blocker <span class="chip">CLAIM</span></h2>
+<a href="svg/erdos-985.svg"><img src="svg/erdos-985.svg" alt="Erdos 985 — external proof, CLA blocker"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-985">Svyable/erdos-985</a> @ 9301dab4a872 ·
+<a href="png/erdos-985.png">PNG</a></p><p><b>Next flip:</b> Independent replay + CLA resolution.</p></section>
+<section class="card"><h2>Erdos 1148 — weaker variant, exact scope <span class="chip">PURE</span></h2>
+<a href="svg/erdos-1148.svg"><img src="svg/erdos-1148.svg" alt="Erdos 1148 — weaker variant, exact scope"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-1148">Svyable/erdos-1148</a> @ d46a4978f7dd ·
+<a href="png/erdos-1148.png">PNG</a></p><p><b>Next flip:</b> Add LICENSE, re-pin, re-CI, queue behind 1168 slot.</p></section>
+<section class="card"><h2>Erdos 629 — n(2)=6 finite certificate <span class="chip">PURE</span></h2>
+<a href="svg/erdos-629.svg"><img src="svg/erdos-629.svg" alt="Erdos 629 — n(2)=6 finite certificate"></a>
+<p><b>Repo:</b> <a href="https://github.com/Svyable/erdos-629">Svyable/erdos-629</a> @ 71913b5a56c5 ·
+<a href="png/erdos-629.png">PNG</a></p><p><b>Next flip:</b> Paperwork fix, then Palomar queue.</p></section></div></body></html>

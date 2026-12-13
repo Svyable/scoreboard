@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640">
+<style>text{fill:#e8ecff;font-family:Arial,sans-serif;font-size:16px}.s{font-size:13px;fill:#aeb9e8}.b{font-size:15px}.h{font-size:13px;fill:#52e6a8;font-weight:bold;letter-spacing:2px}.gold{fill:#ffd166}.mono{font-family:monospace;font-size:14px;fill:#52e6a8}.title{font-size:27px;font-weight:bold}</style>
+<rect width="980" height="640" fill="#0b1020"/>
+<text x="36" y="48" class="title">Erdos 1148 — weaker variant, exact scope</text>
+<rect x="36" y="62" width="70" height="26" rx="13" fill="#52e6a8"/>
+<text x="49" y="80" style="fill:#0b1020;font-weight:bold;font-size:14px">PURE</text>
+<text x="180" y="80" class="s">Svyable/erdos-1148 @ d46a4978f7dd · Challenge.lean, MainReduction.lean</text>
+<rect x="36" y="104" width="370" height="360" rx="16" fill="#101831" stroke="#2b3766"/>
+<g transform="translate(36,118)"><path d="M40 280 C140 90 240 90 350 150" fill="none" stroke="#52e6a8" stroke-width="5"/>
+<path d="M40 300 C160 180 260 190 350 210" fill="none" stroke="#ff6b6b" stroke-width="4" stroke-dasharray="8 6"/>
+<text x="200" y="110" class="s">proved bound</text><text x="210" y="245" class="s">wall / loss</text></g>
+<text x="430" y="118" class="h">PROVED</text>
+<text x="430" y="140" class="b">Weaker variant click-ready at 950ca1a, CI green, no</text>
+<text x="430" y="159" class="b">duplicate; LICENSE fix owed.</text>
+<text x="430" y="194" class="h">MECHANISM SHAPE</text>
+<text x="430" y="216" class="b">Main reduction: curve bound transports to weaker</text>
+<text x="430" y="235" class="b">exponent with exact loss named.</text>
+<text x="430" y="270" class="h">WHERE IT STOPS</text>
+<text x="430" y="292" class="b">Full statement open; weaker scope must never be sold</text>
+<text x="430" y="311" class="b">as main result.</text>
+<rect x="36" y="482" width="908" height="132" rx="14" fill="#0e1a14" stroke="#245c40"/>
+<text x="54" y="508" class="h">LEAN INTERFACE — MISSING CONNECTION AS A TYPE</text>
+<text x="54" y="532" class="mono">theorem erdos_1148_full : Statement1148  -- gap vs weaker variant explicit</text>
+<text x="54" y="559" class="s">Falsifier: Example saturating weaker bound but violating full claim.</text>
+<text x="54" y="578" class="s">Next flip: Add LICENSE, re-pin, re-CI, queue behind 1168 slot.</text>
+</svg>

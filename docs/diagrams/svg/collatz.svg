@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640">
+<style>text{fill:#e8ecff;font-family:Arial,sans-serif;font-size:16px}.s{font-size:13px;fill:#aeb9e8}.b{font-size:15px}.h{font-size:13px;fill:#52e6a8;font-weight:bold;letter-spacing:2px}.gold{fill:#ffd166}.mono{font-family:monospace;font-size:14px;fill:#52e6a8}.title{font-size:27px;font-weight:bold}</style>
+<rect width="980" height="640" fill="#0b1020"/>
+<text x="36" y="48" class="title">Collatz — paid cut, equality unpaid</text>
+<rect x="36" y="62" width="70" height="26" rx="13" fill="#52e6a8"/>
+<text x="49" y="80" style="fill:#0b1020;font-weight:bold;font-size:14px">PURE</text>
+<text x="180" y="80" class="s">Svyable/collatz @ e04567dcd100 · Collatz.lean, Collatz/AffineAlgebra.lean</text>
+<rect x="36" y="104" width="370" height="360" rx="16" fill="#101831" stroke="#2b3766"/>
+<g transform="translate(36,118)"><rect x="45" y="70" width="130" height="190" fill="#24305c" stroke="#6cb6ff" stroke-width="4"/><rect x="225" y="70" width="130" height="190" fill="#3a2430" stroke="#ff6b6b" stroke-width="4"/>
+<line x1="175" y1="165" x2="225" y2="165" stroke="#52e6a8" stroke-width="6"/><text x="140" y="150" class="s gold">paid?</text>
+<text x="70" y="300" class="s">component B</text><text x="235" y="300" class="s">9B-1 side</text></g>
+<text x="430" y="118" class="h">PROVED</text>
+<text x="430" y="140" class="b">54 residue classes mod 1536 reduction merged; affine</text>
+<text x="430" y="159" class="b">license exhausted 191/193 never-ray survivors.</text>
+<text x="430" y="194" class="h">MECHANISM SHAPE</text>
+<text x="430" y="216" class="b">Separating cut: strictly paid crossing for whole</text>
+<text x="430" y="235" class="b">obstructed family; equality crossing is unpaid.</text>
+<text x="430" y="270" class="h">WHERE IT STOPS</text>
+<text x="430" y="292" class="b">Uniform license open; residual classes {7,15,27,31}</text>
+<text x="430" y="311" class="b">no macro chart &lt;=9 pays any size.</text>
+<rect x="36" y="482" width="908" height="132" rx="14" fill="#0e1a14" stroke="#245c40"/>
+<text x="54" y="508" class="h">LEAN INTERFACE — MISSING CONNECTION AS A TYPE</text>
+<text x="54" y="532" class="mono">theorem paid_crossing : forall B in residual, exists path, cost path &lt; rank B /\</text>
+<text x="54" y="551" class="mono">crosses cut</text>
+<text x="54" y="578" class="s">Falsifier: Equality-rank crossing presented as progress: unpaid by definition.</text>
+<text x="54" y="597" class="s">Next flip: Borrow &gt;=10 steps or change rank; exhibit c=1 mod 9 opposite components.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640">
+<style>text{fill:#e8ecff;font-family:Arial,sans-serif;font-size:16px}.s{font-size:13px;fill:#aeb9e8}.b{font-size:15px}.h{font-size:13px;fill:#52e6a8;font-weight:bold;letter-spacing:2px}.gold{fill:#ffd166}.mono{font-family:monospace;font-size:14px;fill:#52e6a8}.title{font-size:27px;font-weight:bold}</style>
+<rect width="980" height="640" fill="#0b1020"/>
+<text x="36" y="48" class="title">Erdos 1218 — strong limit wall</text>
+<rect x="36" y="62" width="70" height="26" rx="13" fill="#52e6a8"/>
+<text x="49" y="80" style="fill:#0b1020;font-weight:bold;font-size:14px">PURE</text>
+<text x="180" y="80" class="s">Svyable/erdos-1218-palomar @ b703f04166e7 · Challenge.lean, Erdos1218.lean</text>
+<rect x="36" y="104" width="370" height="360" rx="16" fill="#101831" stroke="#2b3766"/>
+<g transform="translate(36,118)"><rect x="50" y="70" width="250" height="34" fill="#52e6a8" opacity="0.85"/>
+<rect x="78" y="112" width="250" height="34" fill="#6cb6ff" opacity="0.85"/>
+<rect x="106" y="154" width="250" height="34" fill="#ffd166" opacity="0.85"/>
+<rect x="134" y="196" width="250" height="34" fill="#ff6b6b" opacity="0.85"/>
+<text x="50" y="300" class="s">conditional layers -> unconditional wall</text></g>
+<text x="430" y="118" class="h">PROVED</text>
+<text x="430" y="140" class="b">Non-strong-limit case registered</text>
+<text x="430" y="159" class="b">PALOMAR-2026-12-05-000069; GCH variants prepared,</text>
+<text x="430" y="178" class="b">blocked by one-active rule.</text>
+<text x="430" y="213" class="h">MECHANISM SHAPE</text>
+<text x="430" y="235" class="b">Prefix-cardinality bound + zeros hypothesis feed the</text>
+<text x="430" y="254" class="b">strong-limit/GCH argument shape.</text>
+<text x="430" y="289" class="h">WHERE IT STOPS</text>
+<text x="430" y="311" class="b">Main GCH/strong-limit statement open at</text>
+<text x="430" y="330" class="b">o=omega_{w+1}; prefix_card_le not in main.</text>
+<rect x="36" y="482" width="908" height="132" rx="14" fill="#0e1a14" stroke="#245c40"/>
+<text x="54" y="508" class="h">LEAN INTERFACE — MISSING CONNECTION AS A TYPE</text>
+<text x="54" y="532" class="mono">theorem strong_limit : StrongLimit kappa -&gt; exists c, PairColouring kappa c /\ chi c =</text>
+<text x="54" y="551" class="mono">kappa</text>
+<text x="54" y="578" class="s">Falsifier: Strong-limit cardinal where prefix bound fails or hzeros is false.</text>
+<text x="54" y="597" class="s">Next flip: Land prefix_card_le, discharge hzeros, then GCH package.</text>
+</svg>

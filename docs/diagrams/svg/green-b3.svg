@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640">
+<style>text{fill:#e8ecff;font-family:Arial,sans-serif;font-size:16px}.s{font-size:13px;fill:#aeb9e8}.b{font-size:15px}.h{font-size:13px;fill:#52e6a8;font-weight:bold;letter-spacing:2px}.gold{fill:#ffd166}.mono{font-family:monospace;font-size:14px;fill:#52e6a8}.title{font-size:27px;font-weight:bold}</style>
+<rect width="980" height="640" fill="#0b1020"/>
+<text x="36" y="48" class="title">Erdos 241 Green B3 — energy funnel</text>
+<rect x="36" y="62" width="70" height="26" rx="13" fill="#52e6a8"/>
+<text x="49" y="80" style="fill:#0b1020;font-weight:bold;font-size:14px">PURE</text>
+<text x="180" y="80" class="s">Svyable/green-b3 @ e7e22f899d21 · lean/EnergyAssembly.lean, lean/GreenB3Core.lean</text>
+<rect x="36" y="104" width="370" height="360" rx="16" fill="#101831" stroke="#2b3766"/>
+<g transform="translate(36,118)"><path d="M50 60 H340 L230 210 V300 H160 V210 Z" fill="#24305c" stroke="#6cb6ff" stroke-width="4"/>
+<text x="105" y="120">low-freq energy</text><text x="150" y="265" class="s">constant</text></g>
+<text x="430" y="118" class="h">PROVED</text>
+<text x="430" y="140" class="b">Lemma 16 integer core CI pass; analytic gamma&gt;1/7,</text>
+<text x="430" y="159" class="b">S^3&lt;=13.9956&lt;14. Pieces PURE, interface conditional.</text>
+<text x="430" y="194" class="h">MECHANISM SHAPE</text>
+<text x="430" y="216" class="b">Fourier energy funnel: low-frequency energy (Thm 12)</text>
+<text x="430" y="235" class="b">-&gt; Parseval/Lemma 14 -&gt; constant assembly.</text>
+<text x="430" y="270" class="h">WHERE IT STOPS</text>
+<text x="430" y="292" class="b">Theorem 12 + Parseval + o(1) assembly open; pieces</text>
+<text x="430" y="311" class="b">at different Lean pins, port/replay owed.</text>
+<rect x="36" y="482" width="908" height="132" rx="14" fill="#0e1a14" stroke="#245c40"/>
+<text x="54" y="508" class="h">LEAN INTERFACE — MISSING CONNECTION AS A TYPE</text>
+<text x="54" y="532" class="mono">theorem thm12_energy : lowFreqEnergy f &lt;= C * (card A)^2  -- exact Green parameters</text>
+<text x="54" y="559" class="s">Falsifier: Arithmetica4 stronger-constant CLAIM: audit first, may outrank re-proving</text>
+<text x="54" y="578" class="s">Green.</text>
+<text x="54" y="597" class="s">Next flip: Port both pieces to one pin, replay, then Theorem 12.</text>
+</svg>

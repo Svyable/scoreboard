@@ -7,12 +7,15 @@ Erdos 1218 GCH,Svyable/erdos-1218-gch-palomar,85,55,conditional,blocked one acti
 Rotkiewicz,Svyable/rotkiewicz-palomar,90,35,classical,click-ready
 Erdos 1115,Svyable/erdos-1115,90,40,classical,click-ready adaptation
 Erdos 517 Fejer,Svyable/erdos-517,90,45,classical,click-ready variant
-Erdos 1148 weaker,Svyable/erdos-1148,88,50,PURE,click-ready weaker variant
-Erdos 629 n2=6,Svyable/erdos-629,88,45,PURE,click-ready
-Erdos 902 f2=7,Svyable/erdos-902,88,40,classical,click-ready
-Erdos 652 first,Svyable/erdos-652,88,40,classical,click-ready
-Erdos 669,Svyable/erdos-669,88,40,classical,click-ready
-Erdos 661 Lenz,Svyable/erdos-661,88,40,classical,click-ready
+Erdos 1148 weaker,Svyable/erdos-1148,88,50,classical,click-ready weaker variant LICENSE landed
+Erdos 629 n2=6,Svyable/erdos-629,88,45,classical,click-ready LICENSE landed
+Erdos 902 f2=7,Svyable/erdos-902,88,40,classical,click-ready LICENSE landed
+Erdos 652 first,Svyable/erdos-652,88,40,classical,click-ready LICENSE landed
+Erdos 669,Svyable/erdos-669,88,40,classical,click-ready LICENSE landed
+Erdos 661 Lenz,Svyable/erdos-661,88,40,classical,click-ready LICENSE landed
+Erdos 270 port+linear,Svyable/erdos-270,88,35,port,click-ready LICENSE landed Alexeev credited
+Erdos 351 port+instances,Svyable/erdos-351,88,35,port,click-ready LICENSE landed upstream credited
+Erdos 30 Turan variant,Svyable/erdos-30,75,35,classical,HOLD license scope audit draft PR 71 not click-ready
 Erdos 650 f3<=9,Svyable/erdos-650,80,75,PURE,novel mechanism candidate
 Erdos 460 cumulative deficit,Svyable/erdos-460,55,90,conditional,flip lemma open
 Sidon Joint2 pair-location,Svyable/erdos-30,60,90,conditional,epsilon open
@@ -22,4 +25,4 @@ Green B3 pieces,Svyable/erdos-30,55,65,PURE,Theorem 12 wall
 ProofAtlas 500 board,Svyable/500,70,70,CLAIM,OpenAI kills unverified
 FC 514 statement,google-deepmind/formal-conjectures,60,40,classical,PR 8514 review
 MathEconLib Bellman,matheconlib,80,55,PURE,merged upstream
-Alexeev ports 55/27/182,Svyable/erdos-55,90,20,port,click-ready credited
+Alexeev ports 55/27/182/607/54,Svyable/erdos-55,90,20,port,click-ready credited

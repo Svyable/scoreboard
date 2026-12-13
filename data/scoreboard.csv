@@ -18,7 +18,7 @@ Erdos 351 port+instances,Svyable/erdos-351,88,35,port,click-ready LICENSE landed
 Erdos 30 Turan variant,Svyable/erdos-30,75,35,classical,HOLD license scope audit draft PR 71 not click-ready
 Erdos 650 f3<=9,Svyable/erdos-650,80,75,PURE,novel mechanism candidate
 Erdos 460 cumulative deficit,Svyable/erdos-460,55,90,conditional,flip lemma open
-Sidon Joint2 pair-location,Svyable/erdos-30,60,90,conditional,epsilon open
+Sidon Joint2 pair-location,Svyable/erdos-30,60,90,PURE,PL demand retired; coupled template payment form; epsilon open
 Collatz paid-cut,Svyable/collatz,65,85,PURE,uniform license open
 Leapfrog2 Singer margin,Svyable/erdos-30,85,55,classical,h(N)>sqrt(N)+1/3 i.o.
 Green B3 pieces,Svyable/erdos-30,55,65,PURE,Theorem 12 wall
@@ -26,3 +26,6 @@ ProofAtlas 500 board,Svyable/500,70,70,CLAIM,OpenAI kills unverified
 FC 514 statement,google-deepmind/formal-conjectures,60,40,classical,PR 8514 review
 MathEconLib Bellman,matheconlib,80,55,PURE,merged upstream
 Alexeev ports 55/27/182/607/54,Svyable/erdos-55,90,20,port,click-ready credited
+Rota rank6 vector char5,Svyable/500,85,60,PURE,PR21 merged Sixteen kernel-certified; matroid open priority unaudited
+Erdos-Kleitman e(13 4)=7936,Svyable/500,80,75,conditional,PR18 merged LP-dual cert; Lean equality conditional CompressionHypothesis
+Stable contracts size bound,Svyable/matheconlib,85,60,PURE,merged 37/38; priority audit pending

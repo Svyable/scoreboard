@@ -2,7 +2,7 @@
 """Checker for proof diagrams. Explicit raises: must fail under python3 -O too.
 
 Positive: every diagrams.json row has exact label, proved/mechanism/stops,
-Lean interface, falsifier, next flip; SVG parses; PNG is 980x640.
+Lean interface, falsifier, next flip; SVG parses; PNG dimensions agree with the SVG viewBox.
 Falsifier controls: mutated label / missing falsifier / truncated PNG rejected.
 Boundary: label whitelist is closed; interface must start with 'theorem'.
 """
@@ -25,14 +25,18 @@ def check_row(row, base):
         raise SystemExit(f"FAIL {row['slug']}: interface must be a theorem type")
     svg_path = os.path.join(base, row["svg"])
     png_path = os.path.join(base, row["png"])
-    ET.parse(svg_path)  # raises on malformed SVG
+    root = ET.parse(svg_path).getroot()  # raises on malformed SVG
+    try:
+        _, _, sw, sh = map(float, root.attrib["viewBox"].split())
+    except (KeyError, ValueError):
+        raise SystemExit(f"FAIL {row['slug']}: invalid SVG viewBox")
     with open(png_path, "rb") as fh:
         head = fh.read(24)
     if head[:8] != b"\x89PNG\r\n\x1a\n":
         raise SystemExit(f"FAIL {row['slug']}: not a PNG")
     w, h = struct.unpack(">II", head[16:24])
-    if (w, h) != (980, 640):
-        raise SystemExit(f"FAIL {row['slug']}: PNG {w}x{h}, want 980x640")
+    if (w, h) != (sw, sh) or w <= 0 or h <= 0:
+        raise SystemExit(f"FAIL {row['slug']}: PNG {w}x{h}, want SVG viewBox size {sw:g}x{sh:g}")
 
 def main():
     base = os.path.join(ROOT, "docs", "diagrams")

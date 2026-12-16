@@ -13,3 +13,5 @@ Selected results, with prior work and verification level: `docs/achievements.md`
 Data: `data/scoreboard.csv` · Checker: `python3 scripts/check_scoreboard.py`
 
 Frontier stakes (13 Dec 2026): `docs/frontier.md` · registry `docs/frontier.yaml`
+
+Research standard: `docs/research-standard.md` · Impact matrix: `docs/impact-matrix.md` · MathEcon index: `docs/mathecon-index.md` · ProofAtlas matrix: `docs/proofatlas-matrix.md` · Discoverability audit: `docs/discoverability-audit.md` · Profile draft: `docs/profile-readme.md`

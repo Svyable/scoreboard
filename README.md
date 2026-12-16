@@ -8,6 +8,8 @@ Erdős variants, formalizations, proofs, and contributions to formal repositorie
 
 Live page: https://svyable.github.io/scoreboard/ (GitHub Pages, `docs/`)
 
+Research: [theorem evidence index](docs/theorem-index.md) (declarations, pinned sources, upstream and registry status)
+
 Data: `data/scoreboard.csv` · Checker: `python3 scripts/check_scoreboard.py`
 
 Frontier stakes (13 Dec 2026): `docs/frontier.md` · registry `docs/frontier.yaml`

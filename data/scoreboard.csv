@@ -16,7 +16,7 @@ Erdos 661 Lenz,Svyable/erdos-661,88,40,classical,click-ready LICENSE landed
 Erdos 270 port+linear,Svyable/erdos-270,88,35,port,click-ready LICENSE landed Alexeev credited
 Erdos 351 port+instances,Svyable/erdos-351,88,35,port,click-ready LICENSE landed upstream credited
 Erdos 30 Turan variant,Svyable/erdos-30,75,35,classical,HOLD license scope audit draft PR 71 not click-ready
-Erdos 650 f3<=9,Svyable/erdos-650,80,75,PURE,novel mechanism candidate
+Erdos 650 f3(13)=13,Svyable/erdos-650,88,75,PURE,candidate-novel exact value; Palomar HOLD no LICENSE carve-out (2N port license unknown) yaml covers port not f3; head 9db8e98
 Erdos 460 cumulative deficit,Svyable/erdos-460,55,90,conditional,flip lemma open
 Sidon Joint2 pair-location,Svyable/erdos-30,60,90,PURE,PL demand retired; coupled template payment form; epsilon open
 Collatz paid-cut,Svyable/collatz,65,85,PURE,uniform license open
@@ -26,6 +26,8 @@ ProofAtlas 500 board,Svyable/500,70,70,CLAIM,OpenAI kills unverified
 FC 514 statement,google-deepmind/formal-conjectures,60,40,classical,PR 8514 review
 MathEconLib Bellman,matheconlib,80,55,PURE,merged upstream
 Alexeev ports 55/27/182/607/54,Svyable/erdos-55,90,20,port,click-ready credited
-Rota rank6 vector char5,Svyable/500,85,60,PURE,PR21 merged Sixteen kernel-certified; matroid open priority unaudited
-Erdos-Kleitman e(13 4)=7936,Svyable/500,80,75,conditional,PR18 merged LP-dual cert; Lean equality conditional CompressionHypothesis
-Stable contracts size bound,Svyable/matheconlib,85,60,PURE,merged 37/38; priority audit pending
+Rota rank6 char5 + rota-six,Svyable/500,85,60,PURE,not a resolution: char5 residual mutually-unbiased sextuples; rota-six conditional matroid theorem; Palomar HOLD no LICENSE/yaml in 500; head b5234c3
+Erdos-Kleitman e(13 4)=7936,Svyable/500,90,75,PURE,candidate-novel unconditional Lean LP-dual cert; Palomar HOLD no LICENSE/yaml in 500; head b5234c3
+Stable contracts size bound,Svyable/matheconlib,88,60,PURE,candidate-novel medium-high prior-art risk (Chen-Ghosh ancestor); yaml prepared not submitted; head f550a3a
+Erdos-Kleitman e(17 4)=128888,Svyable/500,90,78,PURE,candidate-novel unconditional Lean LP-dual cert P beats H by 120; Palomar HOLD no LICENSE/yaml in 500; head b5234c3
+Blocking contracts = min vertex cover,Svyable/matheconlib,88,65,PURE,candidate-novel yaml prepared not submitted; NP-hardness written only; head f550a3a

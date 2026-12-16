@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Erdős #936 · Proof Maps</title>
+<meta name="description" content="The four conditional Erdős 936 consequences and the missing abc input, with links to the pinned Lean source.">
+<link rel="stylesheet" href="gallery.css"></head><body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="sitehead"><nav class="wrap" aria-label="Site"><a class="brand" href="./"><strong>S/</strong>Proof maps</a><a class="toplink" href="../">Scoreboard ↗</a></nav></header>
+<main id="content" class="wrap paper">
+<div class="eyebrow">Number theory / Erdős problem 936</div>
+<h1>Four variants.<br>One missing input.</h1>
+<div class="status" data-label="conditional" style="display:inline-block">Conditional reduction</div>
+<p class="lead">For all sufficiently large <var>n</var>, are 2<sup>n</sup> ± 1 and <var>n</var>! ± 1 not powerful? Lean checks all four consequences from weak abc. This proof does not establish weak abc.</p>
+<div class="links"><a class="action" href="#proof">Trace the argument ↓</a><a href="svg/erdos-936.svg">Open SVG ↗</a><a href="png/erdos-936.png">PNG ↗</a><a href="https://www.erdosproblems.com/936">Problem statement ↗</a></div>
+<div class="proof-layout" id="proof">
+<section class="proof-map" aria-labelledby="flow-title"><h2 id="flow-title">Dependency map</h2>
+<div class="flow">
+<a class="gate" href="#assumed"><span class="step-label">01 / Assumption</span><strong>Weak abc</strong><span>One fixed exponent 1 + ε with 0 ≤ ε &lt; 1.</span></a>
+<a href="#checked"><span class="step-label">02 / Checked implication</span><strong>Radical bounds rule out powerful values</strong><span>A powerful integer is at least the square of its radical.</span></a>
+<a href="#outputs"><span class="step-label">03 / Conditional outputs</span><strong>2<sup>n</sup> + 1, 2<sup>n</sup> − 1, <var>n</var>! + 1, <var>n</var>! − 1</strong><span>Each is eventually not powerful under the stated input.</span></a>
+</div></section>
+<section class="evidence" aria-labelledby="ledger"><h2 id="ledger">What the proof establishes</h2>
+<h3 id="assumed">Assumed input</h3><p><code>WeakAbc</code> asks for one abc-type radical inequality with a fixed exponent below 2. A theorem cited by name isn’t a substitute for checking that it has the required type.</p>
+<h3 id="checked">Lean-checked bridge</h3><p><code>erdos_936_of_weakAbc</code> proves the four statements. The same file isolates a sequence-specific route through <code>AbcAlong</code> and <code>SqRadGrowth</code>.</p>
+<h3 id="outputs">Scope</h3><p>Either power-of-two consequence implies infinitely many base-2 non-Wieferich primes. This is not a converse to abc and does not discharge the input.</p>
+<h3>Next check</h3><p>Match any proposed donor statement to the exact input and audit its proof closure. Keep donor credit separate from credit for the bridge.</p>
+</section></div>
+<section class="diagram-download" aria-labelledby="sources"><div class="section-head"><div class="eyebrow">Evidence / fixed revision</div><h2 id="sources">Read the proof</h2></div>
+<ul class="source-list"><li><a href="https://github.com/Svyable/erdos-936/blob/ac979476164d/research/abc-bridge/AbcBridge.lean">AbcBridge.lean at <code>ac979476164d</code></a></li><li><a href="./#erdos-936">Back to the diagram library</a></li></ul>
+</section></main>
+<footer class="sitefoot"><div class="wrap"><span>This page documents a pinned proof, not the live status of every abc claim.</span><a href="https://github.com/Svyable/scoreboard">View repository ↗</a></div></footer>
+</body></html>

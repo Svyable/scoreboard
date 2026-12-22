@@ -8,7 +8,7 @@ Targets are strategic, not claims of completed proofs. Status 2026-12-15.
 |---|---|---|---|---|
 | Erdős #514 | Independent review of cardinal classification | Palomar, FC | Critical | Registered 514 scopes; flagship candidate, review pending |
 | Rota basis | Stronger online theorem / sharpness | FC, Palomar | Critical | Char-5 rank-6 vector PURE; matroid + char 2/3 open |
-| Erdős #650 | Exact finite frontier, uniform exponent | FC, ProofAtlas | Critical | f₃(13)=13 PURE candidate-novel; failure ≥17; m* open |
+| Erdős #650 | Exact finite frontier, uniform exponent | FC, ProofAtlas | Critical | f₃(13)=13 PURE candidate-novel; first failure m*=17 assembled Dec 20, archival replay remaining |
 | Trifference | New exponential-rate bound | Palomar, ProofAtlas | Critical | Reduction + BoxWall; T(10)∈[31,40]; rate open |
 | Erdős–Kleitman | Exact extremal + structural theorem | FC, Palomar | High | e(13,4), e(17,4) PURE candidate-novel; e(14,4) classical |
 | Integer tiling | Unrestricted Helly bound | ProofAtlas, FC | High | #404 T2 PURE transport (donor Prajapati); Helly open |

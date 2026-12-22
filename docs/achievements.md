@@ -27,7 +27,7 @@ Prior work: Bhandari and Khetan prove the matching upper bound for isolated trip
 Related, Lean: for every length n ≥ 768, a trifferent code C satisfies |C|(2/3)^n ≤ 4√2/√n − 16/n + 48√2/n^{3/2} ([folder](https://github.com/Svyable/500/tree/main/novel/399-four-sqrt-two)). This makes an explicit finite remainder for the O(n^{−1/2}(3/2)^n) bound of Bhandari and Khetan. It is not a rate record: Girardi, Della Fiore, Lami and Dalai bring the exponential base below 3/2 ([arXiv:2612.20309](https://arxiv.org/abs/2612.20309)).
 
 **5. Erdős #650, open-3N variant** · Lean, computer-assisted · candidate-novel for this variant
-With intervals of length 3N in place of 2N, every set of at most 13 labels has a full matching, f₃(m) = m for m ≤ 13 ([#37](https://github.com/Svyable/erdos-650/pull/37)). For every m ≥ 17 some set of m labels does not, starting with f₃(17) ≤ 16 ([#45](https://github.com/Svyable/erdos-650/pull/45)). The first failure lies in {14, 15, 16, 17} and is open.
+With intervals of length 3N in place of 2N, every set of at most 13 labels has a full matching, f₃(m) = m for m ≤ 13 ([#37](https://github.com/Svyable/erdos-650/pull/37)). For every m ≥ 17 some set of m labels does not, starting with f₃(17) ≤ 16 ([#45](https://github.com/Svyable/erdos-650/pull/45)). **Update 2026-12-22:** the first failure is exactly 17 — all 26 donor cases plus lower ranks assembled in one pinned CI workspace 2026-12-20 (`KernelClosure.first_failure : IsLeast {m | f3 m < m} 17`, 174 declarations axiom-audited, standard axioms; erdos-650 PRs #135/#148). Standalone archival replay remains; Palomar submission is Sven's decision.
 Prior work: the original 2N problem was solved by van Doorn, Li and Tang ([arXiv:2603.28636](https://arxiv.org/abs/2603.28636)).
 
 **6. Erdős #460, proper-only question** · Lean (via Li's theorem), written (elementary bound)
@@ -52,3 +52,22 @@ Prior work: the proof is Prajapati's ([arXiv:2609.22280](https://arxiv.org/abs/2
 
 - Results board: [svyable.github.io/scoreboard](https://svyable.github.io/scoreboard/)
 - Research repository: [github.com/Svyable/500](https://github.com/Svyable/500)
+
+## December 22, 2026 updates (exact labels)
+
+- **Erdős 738** — exact Formal Conjectures statement proved as donor-credit
+  transport/composition (Hodor–Illingworth–Micek–Steiner finite
+  Gyárfás–Sumner, Palomar 2026-12-16-000053); human referee pending, no
+  novelty claim. Svyable/500 PRs #202/#203.
+- **Erdős 588** — donor proof verified by replay at pinned commit; mechanism
+  note in Svyable/500 (PR #206). Donor credit; registration unconfirmed.
+- **Kleitman e(16,5) candidate 65,116** — construction beats H competitors by
+  4 in Lean; upper bound open (profile-LP gap 207). Svyable/500 PR #351.
+- **Matching (8,25,3) target 591,261** — computational dual certificate;
+  Lean StoredOK batch 1 discharged 79,570/1,915,570 rows (Svyable/500
+  PR #352). Not Lean end-to-end yet.
+- **Erdős 713(ii) adapter** — conditional on donor interface, donor license
+  unchecked (Svyable/500 PR #349).
+- **Kleitman priority note** — general s=4, n=4k+1 theorem Palomar-registered
+  by others 2026-12-20-000087; e(13,4)/e(17,4) above are earlier independent
+  special cases.

@@ -21,3 +21,12 @@ are not upstream-merged unless stated; upstream adoption is maintainer-gated.
 ## Residual
 KRN measurable selection: in metric codomain UHC + compact-valued already gives
 measurability; formalize Berge → measurable selector directly. Non-metric hazard remains.
+
+## Upstream review pending Dec 22, 2026 (not merged, not counted)
+- #969 Demography stable populations, Euler–Lotka, old-age dependency.
+- #972 PAYG pensions, Aaron condition R<G*Gamma, zero-sum transition.
+- #985 Yaari full annuitization without bequest motive; bequest reversal.
+- #986 Topkis unique-maximizer corollary + diamond falsifier.
+- #987 Average-reward uniqueness, long-run average, greedy optimality.
+Classical results formalized; no novelty claim. Uniform equilibrium (issue
+#856) proof donors Schiffner/Jamn11; Sven Bellman/Shapley foundation adjacent.

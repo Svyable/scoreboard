@@ -27,7 +27,7 @@ Prior work: Bhandari and Khetan prove the matching upper bound for isolated trip
 Related, Lean: for every length n ≥ 768, a trifferent code C satisfies |C|(2/3)^n ≤ 4√2/√n − 16/n + 48√2/n^{3/2} ([folder](https://github.com/Svyable/500/tree/main/novel/399-four-sqrt-two)). This makes an explicit finite remainder for the O(n^{−1/2}(3/2)^n) bound of Bhandari and Khetan. It is not a rate record: Girardi, Della Fiore, Lami and Dalai bring the exponential base below 3/2 ([arXiv:2612.20309](https://arxiv.org/abs/2612.20309)).
 
 **5. Erdős #650, open-3N variant** · Lean, computer-assisted · candidate-novel for this variant
-With intervals of length 3N in place of 2N, every set of at most 13 labels has a full matching, f₃(m) = m for m ≤ 13 ([#37](https://github.com/Svyable/erdos-650/pull/37)). For every m ≥ 17 some set of m labels does not, starting with f₃(17) ≤ 16 ([#45](https://github.com/Svyable/erdos-650/pull/45)). **Update 2026-12-22:** the first failure is exactly 17 — all 26 donor cases plus lower ranks assembled in one pinned CI workspace 2026-12-20 (`KernelClosure.first_failure : IsLeast {m | f3 m < m} 17`, 174 declarations axiom-audited, standard axioms; erdos-650 PRs #135/#148). Standalone archival replay remains; Palomar submission is Sven's decision.
+With intervals of length 3N in place of 2N, every set of at most 13 labels has a full matching, f₃(m) = m for m ≤ 13 ([#37](https://github.com/Svyable/erdos-650/pull/37)). For every m ≥ 17 some set of m labels does not, starting with f₃(17) ≤ 16 ([#45](https://github.com/Svyable/erdos-650/pull/45)). **Update 2026-12-22:** the first failure is exactly 17 — all 26 donor cases plus lower ranks assembled in one pinned CI workspace 2026-12-20 (`KernelClosure.first_failure : IsLeast {m | f3 m < m} 17`, 174 declarations axiom-audited, standard axioms; erdos-650 PRs #135/#148). Archival replay PASS Dec 22 (erdos-650 #168 merged, 30 artifacts preserved, standard axioms); Palomar submission is Sven's decision.
 Prior work: the original 2N problem was solved by van Doorn, Li and Tang ([arXiv:2603.28636](https://arxiv.org/abs/2603.28636)).
 
 **6. Erdős #460, proper-only question** · Lean (via Li's theorem), written (elementary bound)
@@ -61,8 +61,8 @@ Prior work: the proof is Prajapati's ([arXiv:2609.22280](https://arxiv.org/abs/2
   novelty claim. Svyable/500 PRs #202/#203.
 - **Erdős 588** — donor proof verified by replay at pinned commit; mechanism
   note in Svyable/500 (PR #206). Donor credit; registration unconfirmed.
-- **Kleitman e(16,5) candidate 65,116** — construction beats H competitors by
-  4 in Lean; upper bound open (profile-LP gap 207). Svyable/500 PR #351.
+- **Kleitman e(16,5)=65,116 THEOREM** — candidate-novel maximality, unconditional
+  Lean certified, packaged /500 #379; priority audit pending, submit Sven click.
 - **Matching (8,25,3) target 591,261** — computational dual certificate;
   Lean StoredOK batch 1 discharged 79,570/1,915,570 rows (Svyable/500
   PR #352). Not Lean end-to-end yet.
@@ -71,3 +71,25 @@ Prior work: the proof is Prajapati's ([arXiv:2609.22280](https://arxiv.org/abs/2
 - **Kleitman priority note** — general s=4, n=4k+1 theorem Palomar-registered
   by others 2026-12-20-000087; e(13,4)/e(17,4) above are earlier independent
   special cases.
+
+## December 22, 2026 evening — stable lightcone (exact labels)
+
+- **Erdős 460(ii) SUBMITTED** by Sven Dec 22 at pin 5f7c482, registry ID pending;
+  (i)/(iii) open, blocker-capacity theorem merged erdos-460 #331.
+- **Erdős 650 preserved + archival replay PASS**, #168 merged; open-3N variant only.
+- **Golomb Y(1,10)>=58 packaged green**, /500 #382 merged, Comparator/Nanoda/
+  leanchecker pass; candidate-novel, Hughes credited, submit queue Rotkiewicz ->
+  e(16,5) -> Golomb (Sven clicks).
+- **Erdős 1024 Phelps–Rödl fully formalized**, /500 #381 merged, classical,
+  another formalization exists; **589 obstruction** /500 #383 merged, exact order open.
+- **Erdős 514 envelope endpoints unconditional**, erdos-514 #109/#110 merged;
+  all of 514 not claimed. **1168** cofinal lift proved, ZFC question open, #72 held CI.
+- **Book packages:** integer tiling universality READY #335; Lonely Runner READY
+  #298 (yaml flip); Stanley m>=5 THEOREM #317 draft, Allen large-k prior, distinct
+  every-m>=5 claim; trifference five-color THEOREM #378 hold, arbitrary palette written;
+  Erdős 16 THEOREM audit done not publish-ready; 1026 located, transplant wall.
+- **MathEconLib upstream review pending (not merged):** #969 stable population,
+  #972 PAYG Aaron, #985 Yaari, #986 Topkis, #987 average-reward uniqueness.
+  Uniform equilibrium proof is Schiffner/Jamn11, not ours; Bellman foundation ours.
+- **Sidon curvature energy THEOREM** /500 #386; coefficient 2sqrt2/3 unchanged.
+  **Kleitman compression spine THEOREM** /500 #385; s=5 m>=4 maximality open.

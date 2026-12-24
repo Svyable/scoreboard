@@ -125,9 +125,9 @@ stated.
   satisfying the remaining hypotheses and violating the conclusion.
   Axioms standard three only.
 - **000054 — PPAD / Nash-hardness boundary marker: INTEGRATED as
-  interface (wave 2).** Fork PR Svyable/matheconlib#179 (OPEN):
+  interface (wave 2).** Fork PR Svyable/matheconlib#179 MERGED into the #165 branch Dec 23:
   `ComputabilityStatus` marker, `EquilibriumClaim` (profile + proof +
-  status), `exists_equilibriumClaim` (finite Nash existence wearing
+  status), `existsEquilibriumClaim` (finite Nash existence wearing
   `existenceOnly`), `EquilibriumAlgorithm` as the extra effective-side
   data, End-of-Line interface with the reduction composition
   (`EndOfLineReduction.toSolver`). No hardness proof attempted — the
@@ -135,7 +135,7 @@ stated.
   statements; a hardness proof would be a term of
   `EndOfLineReduction`, none supplied.
 - **000197/000198 — min-entropy source API: INTEGRATED (wave 2).**
-  Fork PR Svyable/matheconlib#183 (OPEN, stacked on #165 branch): `FinDist.maxProb`,
+  Fork PR Svyable/matheconlib#183 MERGED into the #165 branch Dec 23: `FinDist.maxProb`,
   `FinDist.minEntropy`, `FinDist.HasMinEntropy` (the notes' source
   predicate: no outcome above `2^{-k}`), pushforward bound
   (deterministic maps cannot raise min-entropy; one-way, with the

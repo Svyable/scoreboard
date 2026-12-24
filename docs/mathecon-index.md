@@ -99,3 +99,75 @@ nothing below is merged upstream unless stated.
   uniform-equilibrium claim. Hardie's Solan–Vieille quitting-game
   benchmark fits the Phase 1 definitions (Hardonian, #991); private
   fork benchmark at Svyable/matheconlib#161 (fork-only, not upstream).
+
+## Crypto-notes integration (anthropics/crypto-notes, CC0-1.0)
+
+First-mover integration log: ideas and interface patterns from
+[anthropics/crypto-notes](https://github.com/anthropics/crypto-notes)
+(CC0-1.0, credited per artifact) synthesized into formalized economics
+in the fork (Svyable/matheconlib). Applicability memo (223/223 notes
+skimmed, 15 deep-read):
+`~/workspace/proactivity/crypto-notes-mathecon-applicability-2026-12-23.md`.
+Labels are exact: integrated = merged in the fork; in progress = open
+fork PR; walled = interface/spec only, with the reason; dead end =
+assessed in the memo, not pursued. Nothing here is upstream unless
+stated.
+
+- **000133 — statistical difference via posterior tilt: INTEGRATED.**
+  Fork PR Svyable/matheconlib#168 MERGED `8eb5467`: TV = E_μ|θ|,
+  MI = E_μ[u(θ)], signed-combination separation 1.1953 vs 1.0421 bits
+  (entry above). First crypto-notes pattern in the fork.
+- **000010 — Claims/Evidence split: INTEGRATED (wave 2).** Fork PR
+  Svyable/matheconlib#177 MERGED into the #165 branch Dec 23 (stacked on #165): an Evidence companion for
+  the performance-difference identity — one proved falsifier-variant
+  per load-bearing hypothesis (β < 1; pointwise residual bound;
+  constant residual bound; residual ≤ 0; residual = 0), each variant
+  satisfying the remaining hypotheses and violating the conclusion.
+  Axioms standard three only.
+- **000054 — PPAD / Nash-hardness boundary marker: INTEGRATED as
+  interface (wave 2).** Fork PR Svyable/matheconlib#179 (OPEN):
+  `ComputabilityStatus` marker, `EquilibriumClaim` (profile + proof +
+  status), `exists_equilibriumClaim` (finite Nash existence wearing
+  `existenceOnly`), `EquilibriumAlgorithm` as the extra effective-side
+  data, End-of-Line interface with the reduction composition
+  (`EndOfLineReduction.toSolver`). No hardness proof attempted — the
+  marker makes "exists" vs "computable" machine-distinguishable in
+  statements; a hardness proof would be a term of
+  `EndOfLineReduction`, none supplied.
+- **000197/000198 — min-entropy source API: INTEGRATED (wave 2).**
+  Fork PR Svyable/matheconlib#183 (OPEN, stacked on #165 branch): `FinDist.maxProb`,
+  `FinDist.minEntropy`, `FinDist.HasMinEntropy` (the notes' source
+  predicate: no outcome above `2^{-k}`), pushforward bound
+  (deterministic maps cannot raise min-entropy; one-way, with the
+  constant-map falsifier as a control), support bound
+  `1/|supp| ≤ maxProb`, boundary values (pure: min-entropy 0;
+  uniform: maxProb `1/|α|`). The notes' extractor constructions are
+  NOT ported (graded high in the memo); the API is the layer an
+  extractor statement would quantify over.
+- **000115 — spectral-gap share accounting: IN PROGRESS (CN-3, another
+  lane).** Contraction certificate shape (per-move shares +
+  √-interference ⇒ explicit global constant) being adapted to the
+  Bellman contraction interface in the fork; the note's Fourier
+  theorem itself is not ported.
+- **000222 — one canonical game layer + proved transfer: IN PROGRESS
+  (Hofstadter trunk lane).** The layer pattern is the architecture of
+  the #991 direction (general-profile payoff recursion as the layer,
+  stationary profiles as the specialization); VCVio itself is a dead
+  end (crypto library, pattern only).
+- **000200 — adaptive-corruption tilt (likelihood-ratio balls):
+  SECOND TIER, not yet built.** FinDist robustness API candidate
+  (multiplicative-envelope perturbations with TV corollaries);
+  the √n theorem is not a port target.
+- **000220 — classical copy trick: SECOND TIER, not yet built.**
+  Conditional-resampling lemma candidate for the FinDist
+  entropy/information-order lane; the note's quantum headline is a
+  dead end.
+- **000063 / 000201 / 000215 / 000168 / 000154 — patterns only.**
+  Priced reductions (house rule for adapters), LP dual-certificate
+  pattern, variational-existence pattern, target-map framing,
+  SDP certificate extraction (no SDP API exists to extend). Recorded
+  in the memo; no artifacts planned.
+- **Dead ends (do not re-harvest):** the remaining ~200 notes —
+  deployed-crypto engineering, PKE/KEM/obfuscation constructions,
+  circuit and proof complexity, coding theory, quantum results — are
+  itemized with reasons in the memo's dead-ends appendix.

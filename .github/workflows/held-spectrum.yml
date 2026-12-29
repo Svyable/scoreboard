@@ -1,0 +1,64 @@
+name: Held spectrum 5920c1b8fe24
+on:
+  push:
+    branches: ['held/first-return-spectrum-b0eae580']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: spectrum-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Svyable/mathlib4
+          ref: 5920c1b8fe245ff7a09409cd6bd5e49ae8fe7be4
+          persist-credentials: false
+      - name: Check target and install pinned toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "5920c1b8fe245ff7a09409cd6bd5e49ae8fe7be4"
+          echo "Spectrum head 5920c1b8fe245ff7a09409cd6bd5e49ae8fe7be4"
+          cat lean-toolchain
+          curl -fsSL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch dependencies and build return theory
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          mapfile -t imports < <(sed -nE 's/^(public )?import (Mathlib\.[A-Za-z0-9_.]+)$/\2/p' Spectrum.lean Mathlib/GroupTheory/Perm/Cycle/Return.lean | grep -vxF Mathlib.GroupTheory.Perm.Cycle.Return | sort -u)
+          lake exe cache get "${imports[@]}"
+          lake build Mathlib.GroupTheory.Perm.Cycle.Return
+      - name: Compile and audit all public results
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/held"
+          mkdir -p "$out"
+          lake env lean -o "$out/Spectrum.olean" Spectrum.lean 2>&1 | tee "$out/audit.log"
+          python3 - "$out/audit.log" <<'PY'
+          import re, sys
+          log = open(sys.argv[1]).read()
+          for name in ['realizable_iff','spectrum_card','period_client','period_sets']:
+              match = re.search(r"'Equiv\.Perm\." + name + r"' depends on axioms:\s*\[([^\]]*)\]", log)
+              if not match or set(re.split(r',\s*', match[1].strip())) - {'propext','Classical.choice','Quot.sound'}:
+                  sys.exit('Missing or unapproved axiom report for ' + name)
+          PY
+      - name: Export dependency closure and replay in a fresh empty kernel
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/held"
+          bin="$(lean --print-prefix)/bin"
+          export LEAN_PATH="$out:$(lake env printenv LEAN_PATH)"
+          "$bin/leanexport" Spectrum -- Equiv.Perm.{realizable_iff,spectrum_card,period_client,period_sets} > "$out/proof.export"
+          test -s "$out/proof.export"
+          sha256sum Spectrum.lean "$out/proof.export"
+          cd "$out"
+          env -u LEAN_PATH "$bin/leanchecker" --from-export proof.export

@@ -1,4 +1,4 @@
-name: Held spectrum 5920c1b8fe24
+name: Held spectrum f66b5adf33de
 on:
   push:
     branches: ['held/first-return-spectrum-b0eae580']
@@ -13,17 +13,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           repository: Svyable/mathlib4
-          ref: 5920c1b8fe245ff7a09409cd6bd5e49ae8fe7be4
+          ref: f66b5adf33dea0f797cdf44cc5a37ce9c28c21d0
           persist-credentials: false
       - name: Check target and install pinned toolchain
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "5920c1b8fe245ff7a09409cd6bd5e49ae8fe7be4"
-          echo "Spectrum head 5920c1b8fe245ff7a09409cd6bd5e49ae8fe7be4"
+          test "$(git rev-parse HEAD)" = "f66b5adf33dea0f797cdf44cc5a37ce9c28c21d0"
+          echo "Spectrum head f66b5adf33dea0f797cdf44cc5a37ce9c28c21d0"
           cat lean-toolchain
           curl -fsSL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
@@ -41,7 +41,7 @@ jobs:
           set -euo pipefail
           out="$RUNNER_TEMP/held"
           mkdir -p "$out"
-          lake env lean -o "$out/Spectrum.olean" Spectrum.lean 2>&1 | tee "$out/audit.log"
+          lake env lean -DwarningAsError=true -o "$out/Spectrum.olean" Spectrum.lean 2>&1 | tee "$out/audit.log"
           python3 - "$out/audit.log" <<'PY'
           import re, sys
           log = open(sys.argv[1]).read()

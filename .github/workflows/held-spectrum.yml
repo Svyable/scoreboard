@@ -1,4 +1,4 @@
-name: Held spectrum ef7ef591a04c
+name: Held spectrum 30a899ac7492
 on:
   push:
     branches: ['held/first-return-spectrum-b0eae580']
@@ -16,14 +16,14 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: Svyable/mathlib4
-          ref: ef7ef591a04c61459e671bcf156cdd0e41434c88
+          ref: 30a899ac7492878f2084a8f301ead7f02a65a300
           persist-credentials: false
       - name: Check target and install pinned toolchain
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "ef7ef591a04c61459e671bcf156cdd0e41434c88"
-          echo "Spectrum head ef7ef591a04c61459e671bcf156cdd0e41434c88"
+          test "$(git rev-parse HEAD)" = "30a899ac7492878f2084a8f301ead7f02a65a300"
+          echo "Spectrum head 30a899ac7492878f2084a8f301ead7f02a65a300"
           cat lean-toolchain
           curl -fsSL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"

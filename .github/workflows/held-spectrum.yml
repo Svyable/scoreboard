@@ -1,4 +1,4 @@
-name: Held spectrum 26d4cf2d0763
+name: Held spectrum 92da7c9253ce
 on:
   push:
     branches: ['held/first-return-spectrum-b0eae580']
@@ -16,14 +16,14 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: Svyable/mathlib4
-          ref: 26d4cf2d0763269ffa3e2251cf5b467d234c0d5a
+          ref: 92da7c9253ce0a6810c3772125145d62ff7b8d5d
           persist-credentials: false
       - name: Check target and install pinned toolchain
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "26d4cf2d0763269ffa3e2251cf5b467d234c0d5a"
-          echo "Spectrum head 26d4cf2d0763269ffa3e2251cf5b467d234c0d5a"
+          test "$(git rev-parse HEAD)" = "92da7c9253ce0a6810c3772125145d62ff7b8d5d"
+          echo "Spectrum head 92da7c9253ce0a6810c3772125145d62ff7b8d5d"
           cat lean-toolchain
           curl -fsSL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
@@ -43,10 +43,11 @@ jobs:
           mkdir -p "$out"
           lake env lean -DwarningAsError=true -o "$out/Spectrum.olean" Spectrum.lean 2>&1 | tee "$out/audit.log"
           lake env lean -DwarningAsError=true -o "$out/FiniteReporting.olean" FiniteReporting.lean 2>&1 | tee -a "$out/audit.log"
+          LEAN_PATH="$out:$(lake env printenv LEAN_PATH)" lake env lean -DwarningAsError=true -o "$out/FinitePrice.olean" FinitePrice.lean 2>&1 | tee -a "$out/audit.log"
           python3 - "$out/audit.log" <<'PY'
           import re, sys
           log = open(sys.argv[1]).read()
-          for name in ['Equiv.Perm.' + n for n in ['realizable_iff','spectrum_card','period_client','period_sets','joint_card','joint_realizable_iff','tail_card','mixed_sum','mixed_expect','joint_tail','joint_cdf','longest_return_cdf','mixed_factorization','longest_return_short','skipped_product','skipped_mean','skipped_covariance']] + ['FiniteReporting.' + n for n in ["laminar_transport","variation_report","lossless_iff","lossless_alphabet","posterior_alphabet","contraction_witness","repeated_tv","repeated_strict_iff","crossing_tradeoff","crossing_attain","repeated_sharp","compatible_transport","incompatible_iff_rectangle","rectangle_tradeoff","saturates_iff","rectangle_obstruction","universal_agreement_iff","fair_pair_test","rectangle_attain","rectangle_four","small_universal","rectangle_regrets","rectangle_minimax","quarter_rigidity",'report_optimum','alphabet_bound','global_duality','report_count_bound','sparse_agreement_bound','cube_lower','cube_price','boolean_cube_price','potential_duality','ternary_separation','parity_separation']]:
+          for name in ['Equiv.Perm.' + n for n in ['realizable_iff','spectrum_card','period_client','period_sets','joint_card','joint_realizable_iff','tail_card','mixed_sum','mixed_expect','joint_tail','joint_cdf','longest_return_cdf','mixed_factorization','longest_return_short','skipped_product','skipped_mean','skipped_covariance']] + ['FiniteReporting.' + n for n in ["laminar_transport","variation_report","lossless_iff","lossless_alphabet","posterior_alphabet","contraction_witness","repeated_tv","repeated_strict_iff","crossing_tradeoff","crossing_attain","repeated_sharp","compatible_transport","incompatible_iff_rectangle","rectangle_tradeoff","saturates_iff","rectangle_obstruction","universal_agreement_iff","fair_pair_test","rectangle_attain","rectangle_four","small_universal","rectangle_regrets","rectangle_minimax","quarter_rigidity",'report_optimum','alphabet_bound','global_duality','report_count_bound','sparse_agreement_bound','cube_lower','cube_price','boolean_cube_price','potential_duality','ternary_separation','parity_separation']] + ['FinitePrice.' + n for n in ["ray_test"]]:
               match = re.search(r"'" + re.escape(name) + r"' depends on axioms:\s*\[([^\]]*)\]", log)
               if not match or set(re.split(r',\s*', match[1].strip())) - {'propext','Classical.choice','Quot.sound'}:
                   sys.exit('Missing or unapproved axiom report for ' + name)
@@ -58,8 +59,8 @@ jobs:
           out="$RUNNER_TEMP/held"
           bin="$(lean --print-prefix)/bin"
           export LEAN_PATH="$out:$(lake env printenv LEAN_PATH)"
-          "$bin/leanexport" Spectrum FiniteReporting -- Equiv.Perm.{realizable_iff,spectrum_card,period_client,period_sets,joint_card,joint_realizable_iff,tail_card,mixed_sum,mixed_expect,joint_tail,joint_cdf,longest_return_cdf,mixed_factorization,longest_return_short,skipped_product,skipped_mean,skipped_covariance} FiniteReporting.{laminar_transport,variation_report,lossless_iff,lossless_alphabet,posterior_alphabet,contraction_witness,repeated_tv,repeated_strict_iff,crossing_tradeoff,crossing_attain,repeated_sharp,compatible_transport,incompatible_iff_rectangle,rectangle_tradeoff,saturates_iff,rectangle_obstruction,universal_agreement_iff,fair_pair_test,rectangle_attain,rectangle_four,small_universal,rectangle_regrets,rectangle_minimax,quarter_rigidity,report_optimum,alphabet_bound,global_duality,report_count_bound,sparse_agreement_bound,cube_lower,cube_price,boolean_cube_price,potential_duality,ternary_separation,parity_separation} > "$out/proof.export"
+          "$bin/leanexport" Spectrum FiniteReporting FinitePrice -- Equiv.Perm.{realizable_iff,spectrum_card,period_client,period_sets,joint_card,joint_realizable_iff,tail_card,mixed_sum,mixed_expect,joint_tail,joint_cdf,longest_return_cdf,mixed_factorization,longest_return_short,skipped_product,skipped_mean,skipped_covariance} FiniteReporting.{laminar_transport,variation_report,lossless_iff,lossless_alphabet,posterior_alphabet,contraction_witness,repeated_tv,repeated_strict_iff,crossing_tradeoff,crossing_attain,repeated_sharp,compatible_transport,incompatible_iff_rectangle,rectangle_tradeoff,saturates_iff,rectangle_obstruction,universal_agreement_iff,fair_pair_test,rectangle_attain,rectangle_four,small_universal,rectangle_regrets,rectangle_minimax,quarter_rigidity,report_optimum,alphabet_bound,global_duality,report_count_bound,sparse_agreement_bound,cube_lower,cube_price,boolean_cube_price,potential_duality,ternary_separation,parity_separation} FinitePrice.ray_test > "$out/proof.export"
           test -s "$out/proof.export"
-          sha256sum Spectrum.lean FiniteReporting.lean "$out/proof.export"
+          sha256sum Spectrum.lean FiniteReporting.lean FinitePrice.lean "$out/proof.export"
           cd "$out"
           env -u LEAN_PATH "$bin/leanchecker" --from-export proof.export

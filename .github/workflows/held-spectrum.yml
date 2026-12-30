@@ -1,4 +1,4 @@
-name: Held spectrum 2bc65763ddf0
+name: Held spectrum 12112a80e830
 on:
   push:
     branches: ['held/first-return-spectrum-b0eae580']
@@ -16,14 +16,14 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: Svyable/mathlib4
-          ref: 2bc65763ddf048337f906e2d14660d86f0274ca9
+          ref: 12112a80e830236db64188e3201c829e652405b5
           persist-credentials: false
       - name: Check target and install pinned toolchain
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "2bc65763ddf048337f906e2d14660d86f0274ca9"
-          echo "Spectrum head 2bc65763ddf048337f906e2d14660d86f0274ca9"
+          test "$(git rev-parse HEAD)" = "12112a80e830236db64188e3201c829e652405b5"
+          echo "Spectrum head 12112a80e830236db64188e3201c829e652405b5"
           cat lean-toolchain
           curl -fsSL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
@@ -46,7 +46,7 @@ jobs:
           python3 - "$out/audit.log" <<'PY'
           import re, sys
           log = open(sys.argv[1]).read()
-          for name in ['Equiv.Perm.' + n for n in ['realizable_iff','spectrum_card','period_client','period_sets','joint_card','joint_realizable_iff','tail_card','mixed_sum','mixed_expect','joint_tail','joint_cdf','longest_return_cdf','mixed_factorization','longest_return_short','skipped_product','skipped_mean','skipped_covariance']] + ['FiniteReporting.' + n for n in ["laminar_transport","variation_report","lossless_iff","lossless_alphabet","posterior_alphabet","contraction_witness","repeated_tv","repeated_strict_iff","crossing_tradeoff","crossing_attain","repeated_sharp"]]:
+          for name in ['Equiv.Perm.' + n for n in ['realizable_iff','spectrum_card','period_client','period_sets','joint_card','joint_realizable_iff','tail_card','mixed_sum','mixed_expect','joint_tail','joint_cdf','longest_return_cdf','mixed_factorization','longest_return_short','skipped_product','skipped_mean','skipped_covariance']] + ['FiniteReporting.' + n for n in ["laminar_transport","variation_report","lossless_iff","lossless_alphabet","posterior_alphabet","contraction_witness","repeated_tv","repeated_strict_iff","crossing_tradeoff","crossing_attain","repeated_sharp","compatible_transport","incompatible_iff_rectangle","rectangle_tradeoff","saturates_iff","rectangle_obstruction","universal_agreement_iff","fair_pair_test"]]:
               match = re.search(r"'" + re.escape(name) + r"' depends on axioms:\s*\[([^\]]*)\]", log)
               if not match or set(re.split(r',\s*', match[1].strip())) - {'propext','Classical.choice','Quot.sound'}:
                   sys.exit('Missing or unapproved axiom report for ' + name)
@@ -58,7 +58,7 @@ jobs:
           out="$RUNNER_TEMP/held"
           bin="$(lean --print-prefix)/bin"
           export LEAN_PATH="$out:$(lake env printenv LEAN_PATH)"
-          "$bin/leanexport" Spectrum FiniteReporting -- Equiv.Perm.{realizable_iff,spectrum_card,period_client,period_sets,joint_card,joint_realizable_iff,tail_card,mixed_sum,mixed_expect,joint_tail,joint_cdf,longest_return_cdf,mixed_factorization,longest_return_short,skipped_product,skipped_mean,skipped_covariance} FiniteReporting.{laminar_transport,variation_report,lossless_iff,lossless_alphabet,posterior_alphabet,contraction_witness,repeated_tv,repeated_strict_iff,crossing_tradeoff,crossing_attain,repeated_sharp} > "$out/proof.export"
+          "$bin/leanexport" Spectrum FiniteReporting -- Equiv.Perm.{realizable_iff,spectrum_card,period_client,period_sets,joint_card,joint_realizable_iff,tail_card,mixed_sum,mixed_expect,joint_tail,joint_cdf,longest_return_cdf,mixed_factorization,longest_return_short,skipped_product,skipped_mean,skipped_covariance} FiniteReporting.{laminar_transport,variation_report,lossless_iff,lossless_alphabet,posterior_alphabet,contraction_witness,repeated_tv,repeated_strict_iff,crossing_tradeoff,crossing_attain,repeated_sharp,compatible_transport,incompatible_iff_rectangle,rectangle_tradeoff,saturates_iff,rectangle_obstruction,universal_agreement_iff,fair_pair_test} > "$out/proof.export"
           test -s "$out/proof.export"
           sha256sum Spectrum.lean FiniteReporting.lean "$out/proof.export"
           cd "$out"

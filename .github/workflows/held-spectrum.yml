@@ -1,4 +1,4 @@
-name: Held spectrum bf9dfaa0fa8f
+name: Held spectrum 956e47b5c2a8
 on:
   push:
     branches: ['held/first-return-spectrum-b0eae580']
@@ -16,14 +16,14 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: Svyable/mathlib4
-          ref: bf9dfaa0fa8fb973dfa8845bc0771b2516c6e8fe
+          ref: 956e47b5c2a8e8545a242e435201fb1b0832315f
           persist-credentials: false
       - name: Check target and install pinned toolchain
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "bf9dfaa0fa8fb973dfa8845bc0771b2516c6e8fe"
-          echo "Spectrum head bf9dfaa0fa8fb973dfa8845bc0771b2516c6e8fe"
+          test "$(git rev-parse HEAD)" = "956e47b5c2a8e8545a242e435201fb1b0832315f"
+          echo "Spectrum head 956e47b5c2a8e8545a242e435201fb1b0832315f"
           cat lean-toolchain
           curl -fsSL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
@@ -45,7 +45,7 @@ jobs:
           python3 - "$out/audit.log" <<'PY'
           import re, sys
           log = open(sys.argv[1]).read()
-          for name in ['realizable_iff','spectrum_card','period_client','period_sets','joint_card','joint_realizable_iff','tail_card']:
+          for name in ['realizable_iff','spectrum_card','period_client','period_sets','joint_card','joint_realizable_iff','tail_card','mixed_sum']:
               match = re.search(r"'Equiv\.Perm\." + name + r"' depends on axioms:\s*\[([^\]]*)\]", log)
               if not match or set(re.split(r',\s*', match[1].strip())) - {'propext','Classical.choice','Quot.sound'}:
                   sys.exit('Missing or unapproved axiom report for ' + name)
@@ -57,7 +57,7 @@ jobs:
           out="$RUNNER_TEMP/held"
           bin="$(lean --print-prefix)/bin"
           export LEAN_PATH="$out:$(lake env printenv LEAN_PATH)"
-          "$bin/leanexport" Spectrum -- Equiv.Perm.{realizable_iff,spectrum_card,period_client,period_sets,joint_card,joint_realizable_iff,tail_card} > "$out/proof.export"
+          "$bin/leanexport" Spectrum -- Equiv.Perm.{realizable_iff,spectrum_card,period_client,period_sets,joint_card,joint_realizable_iff,tail_card,mixed_sum} > "$out/proof.export"
           test -s "$out/proof.export"
           sha256sum Spectrum.lean "$out/proof.export"
           cd "$out"
